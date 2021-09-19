@@ -49,7 +49,7 @@ Make a TXT file in `assets/shared/images/characters/offsets` named like `charact
 
 First value is the animation name you setted up in Character.hx, the second value is the X coordinate and the third value is the Y coordinate. Offsets are used to align the character's sprites so they don't look off.
 
-## Health icon
+## Health icons
 
 ![](https://cdn.discordapp.com/attachments/659820105441476640/889095097407402034/unknown.png)
 
@@ -59,6 +59,6 @@ First icon is the main/neutral icon, the second icon is the losing icon and the 
 
 **Each icon has the size of 150x150 pixels.**
 
-## Charting debug menu
+## Charting debug menu playable character
 
 If you want to play as your character using the Charting Debug menu, make sure to add it in `characterList.txt` located at `assets/preload/data`.
