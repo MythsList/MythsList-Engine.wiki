@@ -1,5 +1,3 @@
-# How to add a new character
-
 ## Character.hx
 
 (Let's take for example dad's character code)
