@@ -49,6 +49,14 @@ I don't know how to explain this but if you know how to code you should be able 
 
 The rest is just a "Load the assets" code.
 
+### Making a new portrait
+
+![](https://cdn.discordapp.com/attachments/659820105441476640/889175833195986944/unknown.png)
+
+All portraits should look like the one above. They all have the size of 540x540 pixels unless you want 16 bit portraits so 100x100 pixels.
+
+Make a new PNG file in `assets/shared/images/portraits` named `portrait-character.png` (Replace `character` with the character you chose so for example `portrait-bf.png`)
+
 ### Setting the portraits
 
 ![](https://cdn.discordapp.com/attachments/659820105441476640/889173093417902130/unknown.png)
