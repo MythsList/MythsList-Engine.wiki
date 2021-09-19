@@ -58,3 +58,7 @@ Make a 450x150 PNG file in `assets/preload/images/healthicons` named like `icon-
 First icon is the main/neutral icon, the second icon is the losing icon and the third icon is the winning icon.
 
 **Each icon has the size of 150x150 pixels.**
+
+## Charting debug menu
+
+If you want to play as your character using the Charting Debug menu, make sure to add it in `characterList.txt` located at `assets/preload/data`.
