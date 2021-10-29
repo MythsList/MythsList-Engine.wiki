@@ -10,7 +10,7 @@
 
 ### Getting the sprite sheet's path
 
-![](https://cdn.discordapp.com/attachments/659820105441476640/889085438789316608/unknown.png)
+![](https://cdn.discordapp.com/attachments/659820105441476640/903657039039971399/unknown.png)
 
 `'DADDY_DEAREST'` will be the path of your PNG and of your XML, both the files should be in the same folder and have the same file name. Since my files aren't in an extra folder I only wrote the files' name but if i made a new folder the path would be something like `'folder/DADDY_DEAREST'`.
 
@@ -24,20 +24,14 @@ First value of each animation (Example `'idle'`) shouldn't change **but** the se
 
 ### Finishing the character's code
 
-![](https://cdn.discordapp.com/attachments/659820105441476640/889090947378479104/unknown.png)
+![](https://cdn.discordapp.com/attachments/659820105441476640/903657294582128650/unknown.png)
 
-Each character has that code, make sure to implement it or else the character will not look fine in-game. `playAnim('idle')` will play the character main's animation so for example the **dad** will play the `idle` animation but something like the **GF** will play `danceLeft` or `danceRight` since she doesn't have the `idle` animation but I would recommend doing an `idle` animation or else you will have to code extra stuff.
+Each character has that line of code, make sure to implement it or else the character will be static. `playAnim('idle')` will play the character main's animation so for example the **dad** will play the `idle` animation but something like the **GF** will play `danceLeft` or `danceRight` since she doesn't have the `idle` animation but I would recommend doing an `idle` animation or else you will have to code extra stuff.
 
-### Extra code
+### Extra code if your character has an already flipped sprite sheet
 
 ![](https://cdn.discordapp.com/attachments/659820105441476640/889092198245732372/unknown.png)
 ![](https://cdn.discordapp.com/attachments/659820105441476640/889092622528937994/unknown.png)
-
-If your character has an already flipped sprite sheet like BF, implement the code above.
-
-![](https://cdn.discordapp.com/attachments/659820105441476640/889092868667502592/unknown.png)
-
-If you want to include your character in the Character Selection menu, implement the code above.
 
 ## Offsets
 
@@ -49,7 +43,7 @@ First value is the animation name you setted up in Character.hx, the second valu
 
 ## Health icons
 
-![](https://cdn.discordapp.com/attachments/659820105441476640/889095097407402034/unknown.png)
+![](https://cdn.discordapp.com/attachments/659820105441476640/903658710138757160/unknown.png)
 
 Make a 450x150 PNG file in `assets/preload/images/healthicons` named like `icon-character.png` (Replace character with your character's name so for example `icon-dad.png`)
 
@@ -57,6 +51,12 @@ First icon is the main/neutral icon, the second icon is the losing icon and the 
 
 **Each icon has the size of 150x150 pixels.**
 
-## Charting debug menu playable character
+## Playable character
+
+### Charting debug menu
 
 If you want to play as your character using the Charting Debug menu, make sure to add it in `characterList.txt` located at `assets/preload/data`.
+
+### Character selection menu
+
+If you want to make your character playable and selectable via the character selection menu, just follow what the comment says in CharacterSelectionSubState.hx, you just have to fill 2 arrays.
